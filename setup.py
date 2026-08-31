@@ -31,7 +31,7 @@ setup(
     python_requires=">=3.8, <4",
     install_requires=[
         "yarl==1.4.2",
-        "pillow==10.2.0",
+        "pillow==12.3.0",
         "asyncio",
         "aiodocker",
         "aiorwlock",
